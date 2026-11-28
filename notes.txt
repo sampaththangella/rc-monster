@@ -1,0 +1,21 @@
+RC Monster - 4 mecanum wheels, RPLIDAR A1, ESP32
+Stop at 30cm, control from website with joystick
+Parts: ACEBOTT kit $72, RPLIDAR A1 $99, battery $15-20
+Size: 30cm long x 20cm wide
+Wheels: 4 mecanum wheels at corners, go side to side and spin.
+LiDAR: RPLIDAR A1 in middle on top, sees all around, stop at 30cm to anything if in front or around 360 view.
+Control: website with joystick and buttons, Via Bluetooth or WiFi.
+Test: hallway at home and outside in front of garage if not good.
+Moves: forward, back, left, right, spin, side to side.
+Website buttons: joystick plus forward, back, left, right, spin left, spin right, slide left, slide right, stop.
+If LiDAR sees a wall at 30cm, the car will slow down or stop if you continue going toward the object.
+Mecanum wheels: each wheel has small diagonal rollers, so when all four wheels turn the same way the car goes forward, when the left and the right wheels turn opposite ways the car slides sideways, and when the front and back wheels turn opposite ways the car spins in place.
+LiDAR scan: the RPLIDAR A1 spins around in a full circle and uses a laser to measure how far away walls and objects are, up to 12 meters away, and it keeps sending those distances to the ESP32 while the car is driving.
+Stopping plan: the ESP32 checks the LiDAR distance all the time, and when something gets closer than 30 centimeters on any side, the car slows down and it will send a beeping sound to the remote control using WiFi and Bluetooth, and then the car will completely stop before it can hit the wall or object.
+Website layout: the top of the website says RC Monster, the middle has a big joystick driving in all directions or 360, and below that there are separate buttons for forward, back, left, right, spin left, spin right, slide left, slide right and a big red stop button.
+ESP32 job: the ESP32 is the brain of the car, it connects to WiFi, it listens for the joystick and the button commands from the website, and then it tells each of the four motors how fast to turn and in which direction.
+Kit parts: the ACEBOTT kit gives me the chassis, four motors, four mecanum wheels, the ESP32 board, and I will add RPLIDAR A1 on top and the rechargeable battery pack inside the car.
+Battery plan: the car uses a 7.4 volt rechargeable battery pack that charges with a USB-C cable, I will charge it fully before every test drive, and I will stop driving when the battery gets low so the car does not stop in the middle of the hallway.
+Mounting plan: the LiDAR sits in the middle on top of the car so it can see all around 360 degrees, the ESP32 board sits at the bottom left inside the car, the battery sits on the right side, the four wheels sit at the four corners, and the wires will be routed neatly inside so they do not get caught in the wheels.
+Test plan: first I will test the wheels with the car lifted off the ground, then I will drive forward and back in the hallway, then I will test side to side and spinning, and last i will drive slowly toward a wall to check that is stops at 30 centimeters.
+Safety plan: I will only test in a clear hallway with no people or pets in the way, I will keep my finger near the stop button on the website, I will not drive at full speed near a wall, and I will charge the batteryon a table and not leave it charging overnight.
